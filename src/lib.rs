@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-desktop-startup — XDG autostart manager.
 //!
 //! Scans /etc/xdg/autostart + ~/.config/autostart for .desktop files,

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-desktop-startup-maintenance
-description: Maintain SigmaOS-desktop-startup (system): desktop startup
+description: "Maintain SigmaOS-desktop-startup (system): desktop startup"
 ---
 
 # SigmaOS-desktop-startup Maintenance & Parity Skill

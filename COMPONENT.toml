@@ -7,7 +7,7 @@ description = "desktop startup"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-desktop-startup"]
 depends_on = []
 
 [maturity]

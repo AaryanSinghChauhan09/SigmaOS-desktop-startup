@@ -4,7 +4,7 @@ desktop startup
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-desktop-startup`
 - **Maturity:** Implemented
 - **Language:** rust
 
